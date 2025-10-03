@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CÔNG TY CỔ PHẦN THƯƠNG MẠI DỊCH VỤ PHƯỚC THỊNH VN</title>
+  <meta name="description" content="Trang giới thiệu Công ty Cổ phần Thương mại Dịch vụ Phước Thịnh VN" />
+  <style>
+    :root{
+      --bg:#ffffff;
+      --card:#f4f6fa;
+      --text:#222222;
+      --muted:#555555;
+      --brand:#2a6df4;
+      --accent:#20a759;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;padding:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--text);background:var(--bg)}
+    a{color:var(--brand);text-decoration:none}
+    .container{max-width:1080px;margin:0 auto;padding:0 16px}
+    header{background:#f8f9fc;border-bottom:1px solid #ddd;position:sticky;top:0;z-index:10}
+    .header-inner{display:flex;align-items:center;justify-content:space-between;min-height:68px}
+    .brand-name{font-size:16px;margin:0}
+    .nav a{margin-left:16px;color:var(--text);opacity:.8}
+    .nav a:hover{opacity:1}
+    .hero{padding:72px 0;text-align:center;background:#eaf0ff}
+    .hero h2{font-size:32px;margin:0 0 12px}
+    .btn{background:var(--brand);color:#fff;padding:12px 18px;border-radius:12px;font-weight:600;display:inline-block}
+    .btn:hover{filter:brightness(1.1)}
+    .section{padding:56px 0}
+    .section.alt{background:#f9f9f9}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+    .card{background:var(--card);border:1px solid #ddd;border-radius:12px;padding:18px}
+    .legal-item{background:var(--card);padding:12px;border-radius:10px;margin:6px 0;border:1px solid #ddd}
+    form{display:grid;gap:10px}
+    input,textarea{padding:10px;border-radius:10px;border:1px solid #ccc;background:#fff;color:var(--text)}
+    footer{border-top:1px solid #ddd;text-align:center;padding:20px 0;background:#f8f9fc}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container header-inner">
+      <h1 class="brand-name">CÔNG TY CP TM DV PHƯỚC THỊNH VN</h1>
+      <nav class="nav">
+        <a href="#about">Giới thiệu</a>
+        <a href="#services">Dịch vụ</a>
+        <a href="#legal">Pháp lý</a>
+        <a href="#contact">Liên hệ</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h2>Đồng hành cùng doanh nghiệp của bạn</h2>
+      <p>Chúng tôi cung cấp dịch vụ thương mại, phân phối và giải pháp vận hành tối ưu.</p>
+      <a class="btn" href="#contact">Liên hệ ngay</a>
+    </div>
+  </section>
+
+  <main>
+    <section id="about" class="section">
+      <div class="container">
+        <h3>Về chúng tôi</h3>
+        <p>Công ty Cổ phần Thương mại Dịch vụ Phước Thịnh VN hoạt động trong lĩnh vực thương mại & dịch vụ, lấy chữ tín làm trọng tâm.</p>
+      </div>
+    </section>
+
+    <section id="services" class="section alt">
+      <div class="container">
+        <h3>Dịch vụ</h3>
+        <div class="cards">
+          <div class="card"><h4>Thương mại & Phân phối</h4><p>Phân phối hàng hóa, xây dựng kênh bán hàng.</p></div>
+          <div class="card"><h4>Thu mua & Hậu cần</h4><p>Tối ưu chi phí thu mua, kho vận và giao nhận.</p></div>
+          <div class="card"><h4>Tư vấn giải pháp</h4><p>Tư vấn chiến lược thị trường & vận hành.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="legal" class="section">
+      <div class="container">
+        <h3>Thông tin pháp lý</h3>
+        <div class="legal-item"><strong>Mã số doanh nghiệp:</strong> 3703332011</div>
+        <div class="legal-item"><strong>Ngày đăng ký:</strong> 26/05/2025</div>
+        <div class="legal-item"><strong>Địa chỉ:</strong> Số 127 Đường ĐT 747, P. Uyên Hưng, TP. Tân Uyên, Bình Dương</div>
+        <div class="legal-item"><strong>Vốn điều lệ:</strong> 1.000.000.000 đồng</div>
+        <div class="legal-item"><strong>Người đại diện pháp luật:</strong> Chu Văn Phước – Giám đốc</div>
+      </div>
+    </section>
+
+    <section id="contact" class="section alt">
+      <div class="container">
+        <h3>Liên hệ</h3>
+        <form onsubmit="return sendMessage(event)">
+          <input type="text" name="name" placeholder="Họ và tên" required>
+          <input type="email" name="email" placeholder="Email" required>
+          <textarea name="message" rows="5" placeholder="Nội dung" required></textarea>
+          <button class="btn" type="submit">Gửi</button>
+          <p id="form-status"></p>
+        </form>
+        <p><strong>Điện thoại:</strong> 0772126873<br>
+           <strong>Email:</strong> nguyenvanthantan25062000@gmail.com</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> CÔNG TY CP TM DV PHƯỚC THỊNH VN</p>
+  </footer>
+
+  <script>
+    function sendMessage(e){
+      e.preventDefault();
+      const form = e.target;
+      const name = form.name.value;
+      document.getElementById('form-status').textContent = "Cảm ơn " + name + "! Chúng tôi đã nhận được thông tin.";
+      form.reset();
+    }
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
